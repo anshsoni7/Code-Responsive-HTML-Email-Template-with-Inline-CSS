@@ -1,0 +1,10 @@
+Submit one Google Drive folder containing:
+- newsletter.html (final, under 100KB)
+- IMAGE_ASSETS/ (optimized images used)
+- destinations/ (all seven HTML pages)
+- Email_QA_Matrix.csv (six viewport tests, seven links and source checks)
+- Compatibility_Report.csv (actual available email-client tests; NOT_TESTED otherwise)
+- README.md and Compatibility_Summary.txt
+- evidence/ (actual browser screenshots and any available email-client evidence)
+- COMPLETION_NOTE.txt (job ID, completion date, files, remaining limitations)
+Grant the authorized reviewer Viewer access and submit the folder link. Do not claim live distribution or client certification without actual evidence.

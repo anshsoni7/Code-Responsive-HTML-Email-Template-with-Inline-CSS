@@ -1,0 +1,19 @@
+SURESH KUMAR BUSINESS ADVISORY | December 2026 business brief
+Audience: small business owners and operations leads. Tone: practical, clear, professional; no guarantees.
+Palette: navy #14364A, teal #087F79, background #F2F6F4, body #233D49, white #FFFFFF. Arial/Helvetica/sans-serif. Max container 600px; interior padding 24px desktop / 20px mobile; use 16px body, 12px eyebrow, 30px heading (24px secondary mobile), 21px section headings, 14px footer. Use fluid images, 44px CTA height, clear focus states and readable contrast.
+Header: Suresh Kumar Business Advisory; DECEMBER 2026 / BUSINESS BRIEF
+Hero: planning_hero.png; alt: Bar chart showing rising business planning indicators.
+Headline: Plan with clarity. Build a stronger quarter.
+Intro: A practical briefing for business owners who want clearer priorities, healthier cash flow and more confident decisions.
+Primary CTA: Explore the planning guide
+01 / REVIEW
+Make cash flow visible
+Review upcoming commitments and expected receipts before setting your next spending priorities.
+Get the checklist
+02 / ACT
+Turn priorities into progress
+Choose a small set of measurable goals, assign owners and review progress regularly.
+Explore advisory services
+Footer: Suresh Kumar Business Advisory; Visit our website; Connect with us; Manage preferences; Unsubscribe; Business planning insights | December 2026.
+Logo alt: Suresh Kumar Business Advisory. PNGs are the email-ready assets; SVGs are editable originals. Use LINK_REGISTER.csv for all seven hrefs. Local pages are preview destinations only. No sending, account changes or external publishing.
+Match both PNG references: centered white single-column email, header, hero, headline, intro, primary CTA, two separated content blocks, dark footer. Use presentation tables with role="presentation" and semantic headings and paragraphs. All base CSS inline; only necessary embedded media queries at 480px and 600px. No external stylesheet. Keep HTML under 100KB excluding images.

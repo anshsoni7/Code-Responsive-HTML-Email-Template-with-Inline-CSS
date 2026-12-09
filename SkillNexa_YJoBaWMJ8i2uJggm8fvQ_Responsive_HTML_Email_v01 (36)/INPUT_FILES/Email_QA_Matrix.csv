@@ -1,0 +1,21 @@
+
+
+Test_ID,Environment,Viewport_px,Check,Result,Evidence_path,Notes
+B01,Google Chrome,320,"Layout, text, image, CTA and horizontal overflow",PASS,,
+B02,Google Chrome,375,"Layout, text, image, CTA and horizontal overflow",PASS,,
+B03,Google Chrome,480,"Layout, text, image, CTA and horizontal overflow",PASS,,
+B04,Google Chrome,600,"Layout, text, image, CTA and horizontal overflow",PASS,,
+B05,Google Chrome,800,"Layout, text, image, CTA and horizontal overflow",PASS,,
+B06,Google Chrome,1440,"Layout, text, image, CTA and horizontal overflow",PASS,,
+L01,Local browser,,"Open Explore the planning guide and verify page title",PASS,,
+L02,Local browser,,"Open Get the checklist and verify page title",PASS,,
+L03,Local browser,,"Open Explore advisory services and verify page title",PASS,,
+L04,Local browser,,"Open Visit our website and verify page title",PASS,,
+L05,Local browser,,"Open Connect with us and verify page title",PASS,,
+L06,Local browser,,"Open Manage preferences and verify page title",PASS,,
+L07,Local browser,,"Open Unsubscribe and verify page title",PASS,,
+Q01,Source review,,"HTML5 structure and presentation tables",PASS,,
+Q02,Source review,,"Inline base CSS; only permitted breakpoint queries",PASS,,
+Q03,Source review,,"Alt text and image paths",PASS,,
+Q04,Source review,,"HTML less than 100KB",PASS,,
+Q05,Source review,,"Visual fidelity desktop/mobile",PASS,,

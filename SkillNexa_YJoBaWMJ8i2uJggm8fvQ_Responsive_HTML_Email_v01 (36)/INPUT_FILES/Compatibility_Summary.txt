@@ -1,0 +1,3 @@
+Document actual browser results, available email-client tests, evidence filenames, remaining rendering risks for Gmail, Outlook and Apple Mail, and any NOT_TESTED environments. Do not report browser results as email-client certification.
+
+

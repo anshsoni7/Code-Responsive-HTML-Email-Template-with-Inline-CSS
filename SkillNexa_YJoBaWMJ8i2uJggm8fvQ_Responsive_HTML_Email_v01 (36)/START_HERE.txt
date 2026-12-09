@@ -1,0 +1,9 @@
+Suresh Kumar Business Advisory | Responsive HTML Email
+Job ID: YJoBaWMJ8i2uJggm8fvQ | Compensation: INR 726 | Due: 07 December 2026 | Duration: 1 business day
+Objective: implement the supplied desktop/mobile newsletter as a responsive HTML email.
+1. Review INPUT_FILES/references/desktop_1440.png and mobile_375.png, CONTENT_AND_DESIGN_SPEC.txt, IMAGE_ASSETS and LINK_REGISTER.csv.
+2. Copy INPUT_FILES/ to your working folder and rename newsletter_starter.html to newsletter.html. Implement the header, hero, sections and CTAs using semantic text and nested presentation tables.
+3. Implement the footer and all seven local destinations. Use inline base CSS only; minimal embedded responsive queries at 480px and 600px are permitted. Max width 600px; HTML below 100KB; optimize PNGs and include alt text.
+4. Run the local server described in README.md. Test at 320, 375, 480, 600, 800 and 1440px; check all links and overflow. Save actual screenshots. Test available Gmail, Outlook and Apple Mail only with authorized access; record unavailable clients as NOT_TESTED. No actual newsletter distribution. Local social/preferences/unsubscribe pages are not live services.
+5. Complete Email_QA_Matrix.csv, Compatibility_Report.csv, README.md and Compatibility_Summary.txt with actual evidence, including known compatibility risks. Check HTML5 structure, relative paths, readability and visual fidelity.
+6. Submit according to SUBMISSION_CHECKLIST.txt in one Google Drive folder with authorized reviewer Viewer access by 07 December 2026.
